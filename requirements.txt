@@ -1,0 +1,14 @@
+# requirements.txt
+torch
+torchvision
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tqdm
+pillow
+opencv-python
+albumentations
+efficientnet-pytorch
+gradio
